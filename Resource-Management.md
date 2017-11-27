@@ -153,9 +153,20 @@ be tagged with these tags.
 **Parameters**: This is a simple key-value list. That's how we can
 define parameters for our CloudFormation template.
 
-## CLI
+# CLI
 
-#### list
+```
+Commands:
+  shelter resource create <resource-name>  # Create a specific resource
+  shelter resource delete <resource-name>  # Delete a specific resource
+  shelter resource help [COMMAND]          # Describe subcommands or one specific subcommand
+  shelter resource list                    # List all managed resources
+  shelter resource output <resource-name>  # Display resource output
+  shelter resource status <resource-name>  # Resource status
+  shelter resource update <resource-name>  # Update a specific resource
+```
+
+### list
 
 With `list` we can check our resource inventory.
 
@@ -164,7 +175,7 @@ $ bundle exec shelter resource list
 testbucketresource
 ```
 
-#### create
+### create
 
 With `create`, we can create a specific resource.
 
@@ -173,7 +184,7 @@ $ bundle exec shelter resource create testbucketresource
 Waiting for 'stack_create_complete' on 'res-testbucketresource'...
 ```
 
-#### update
+### update
 
 With `update`, we can update a specific resource.
 
@@ -182,7 +193,7 @@ $ bundle exec shelter resource update testbucketresource
 Waiting for 'stack_update_complete' on 'res-testbucketresource'...
 ```
 
-#### status
+### status
 
 With `status`, we can ask for the stack status.
 
@@ -202,7 +213,7 @@ Resource ID: res-t-S3Po-W66XXXXXXXXX
   Resource Status: CREATE_COMPLETE
 ```
 
-#### output
+### output
 
 If we defined Outputs in our template, we can easily list them all with
 the `output` command.
@@ -213,7 +224,7 @@ AccessKeyID: AKIXXXXXXXXXXXXXXXXX
 SecretKeyID: 3cXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXuI
 ```
 
-#### delete
+### delete
 
 With `delete` we can delete the whole stack.
 
